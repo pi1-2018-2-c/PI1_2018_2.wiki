@@ -1,6 +1,8 @@
 Data | Versão | Descrição | Responsáveis
 -- | -- | -- | --
 25/09/2018 | 0.1 | Adição da documentação das sprints | Fabiana Ribas
+25/09/2018 | 0.1 | Adição da documentação das sprints | Fabiana Ribas
+25/09/2018 | 0.1 | Adição da documentação das sprints | Fabiana Ribas
 
 
 ***
