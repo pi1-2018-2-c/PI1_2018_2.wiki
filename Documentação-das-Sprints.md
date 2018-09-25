@@ -4,14 +4,68 @@ Data | Versão | Descrição | Responsáveis
 
 
 ***
-
 ## Planejamento Sprint 00
+### Foco: 
+Definição do projeto a partir de votação.
+
+## 1. Resumo da Sprint
+
+__Número da sprint__: 0
+
+__Data de início__: 03/09/2018
+
+__Data de Término__: 06/09/2018
+
+__Duração__: 4 dias
+
+__Membros presentes__: Todos
+
+## 2. Papéis
+
+- Product Owner:
+  - Juliana Petrocchi
+
+- Scrum Master:
+  - Vinícius Oliveira
+
+- Arquiteto:
+  - Caio Araújo
+
+- DevOps:
+  - Caio Oliveira
+
+- Desenvolvedores:
+  - Fabiana Ribas
+  - Felipe Agustini
+  - Vinícius Cantuária
+  - Gabriel Albino
+  - Igor Araújo
+  - Matheus R
+
+## 3. Planejamento da Sprint
+
+O planejamento da sprint foi feito a partir do problema proposto pela PO. No qual engloba temas relacionados a Assistência remota. A turma decidiu o tema através de votação e a partir da análise do equilíbrio entre tempo, dinheiro e escopo.
+
+## 4. Backlog da Sprint
+
+Issue | Descrição | Status
+-- | -- | --
+00 | editar quando tiver issues | NOVO ou DIVIDA
+
+## Focos de melhoria
+
+### Explicar tema do projeto para toda a turma.
+Esclarecer o tema votado pela turma para resolver o problema proposto pela PO, devido a falta de alguns integrantes da turma.
+
+***
+
+## Planejamento Sprint 01
 ### Foco: 
 Consolidação da equipe responsável pelo projeto e definição do projeto.
 
 ## 1. Resumo da Sprint
 
-__Número da sprint__: 0
+__Número da sprint__: 1
 
 __Data de início__: 10/09/2018
 
@@ -55,18 +109,21 @@ Issue | Descrição | Status
 
 ## Focos de melhoria
 
+### Explicar tema do projeto para toda a turma.
+Unificar a esclarecer a ideia sugerida pela turma para resolver o problema proposto pela PO.
+ 
 ### Deixar claro a Arquitetura do projeto para toda equipe.
 A arquitetura do projeto não está clara para todos os participantes do projeto.
 
 ***
 
-## Planejamento Sprint 01
+## Planejamento Sprint 02
 ### Foco: 
 Fechar documentação referente a arquitetura, iniciar o EAP e definir o escopo do projeto.
 
 ## 1. Resumo da Sprint
 
-__Número da sprint__: 1
+__Número da sprint__: 2
 
 __Data de início__: 17/09/2018
 
@@ -115,13 +172,13 @@ Equipe demorou mais da metade da Sprint anterior para conseguir harmonizar as id
 
 ***
 
-## Planejamento Sprint 02
+## Planejamento Sprint 03
 ### Foco: 
 Iniciar documentação referente ao TAP, Road Map, realizar a distribuição das issues e preparar ambiente de desenvolvimento.
 
 ## 1. Resumo da Sprint
 
-__Número da sprint__: 2
+__Número da sprint__: 3
 
 __Data de início__: 24/09/2018
 
