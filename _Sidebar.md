@@ -1,4 +1,4 @@
-# [Mais informações sobre o SCMDM]
+## Informações sobre o SCMDM
 
 - [Home](Home)
 
