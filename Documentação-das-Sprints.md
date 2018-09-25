@@ -156,6 +156,7 @@ __Membros presentes__: Todos
 ## 3. Planejamento da Sprint
 
 O planejamento da sprint foi feito com dificuldades, devido à incerteza do que podíamos, ou não, usar como ferramenta, e das informações que possuíamos sobre o projeto. Além da dificuldade de comunicação com a turma, devido o alto número de integrantes.
+
 Por isso, foi decidido que na semana o Time se reunirá para refatorar e fazer os documentos do projeto. Dando enfase ao TAP, escopo, preparação do ambiente de desenvolvimento, Road Map e distribuição das issues. Deste modo, histórias de usuários e requisitos funcionais serão especificados.
 
 ## 4. Backlog da Sprint
