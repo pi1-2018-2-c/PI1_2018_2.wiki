@@ -4,9 +4,11 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.2 | Adição novo caso de uso, US07 - Criar Nova Senha | Vinícius Cantuária
 25/09/2018 | 0.3 | Adição especificação do UC01 - Criar Usuário | Vinícius Cantuária
 
+# Tabela dos Casos de Uso
+
 Identificador | Título
 -- | --
-UC01 | Criar Usuário
+[UC01](#uc01---criar-usuário) | Criar Usuário
 UC02 | Deletar Usuário
 UC03 | Visualizar Perfil
 US04 | Editar Perfil
@@ -56,3 +58,5 @@ US14 | Informar Status do Medicamento
 
   1. Sistema informa que usuário já é cadastrado.
   2. O caso de uso retorna para o passo 3.
+
+[retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
