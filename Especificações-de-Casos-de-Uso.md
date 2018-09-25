@@ -4,13 +4,14 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.2 | Adição novo caso de uso, US07 - Criar Nova Senha | Vinícius Cantuária
 25/09/2018 | 0.3 | Adição especificação do UC01 - Criar Usuário | Vinícius Cantuária
 25/09/2018 | 0.4 | Correção do fluxo principal do UC01 - Criar Usuário | Vinícius Cantuária
+25/09/2018 | 0.5 | Adição especificação do UC02 - Deletar Usuário | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
 Identificador | Título
 -- | --
 [UC01](#uc01---criar-usuário) | Criar Usuário
-UC02 | Deletar Usuário
+[UC02](#uc02---deletar-usuário) | Deletar Usuário
 UC03 | Visualizar Perfil
 US04 | Editar Perfil
 US05 | Fazer Login
@@ -60,5 +61,48 @@ US14 | Informar Status do Medicamento
 
   1. Sistema informa que usuário já é cadastrado.
   2. O caso de uso retorna para o passo 3.
+
+[retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
+
+## UC02 - Deletar Usuário
+
+### 1 Descrição
+  - O sistema deverá permitir a exclusão de um usuários existente caso o usuário não queira mais utilizar a aplicação.
+
+### 2 Atores
+  - Usuário
+
+### 3 Pré Condições
+  - Usuário está cadastrado no sistema.
+
+### 4 Fluxo Principal
+  4.1 FP02 - Deletar Usuário
+
+  - O caso de uso começa quando uma pessoa deseja deletar o seu perfil do sistema.
+
+  1. Usuário acessa a opção de login.
+  2. Usuário coloca seu e-mail e sua senha.
+  3. Usuário clica em fazer login.
+  4. Usuário clica na opção perfil.
+  5. Sistema mostra o perfil do usuário.
+  6. Usuário clica na opção de deletar perfil.
+  7. Usuário confirma exclusão do perfil. [FA01]
+  8. O caso de uso se encerra.
+
+### 5 Fluxo Alternativos
+  5.1 FA01 - Cancelar Exclusão do Perfil
+
+  - Se no passo 7, do fluxo principal, o usuário cancelar a exclusão, então
+
+  1. Sistema mostra o perfil do usuário.
+  2. O caso de uso se encerra.
+
+### 6 Fluxo de Excessão
+  6.1 FE02 - Usuário não está cadastrado
+
+  - Se no passo 2, do fluxo principal, o usuário colocar informações de um usuário não cadastrado, então
+
+  1. Sistema informa que usuário não está cadastrado.
+  2. O caso de uso retorna para o passo 2.
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
