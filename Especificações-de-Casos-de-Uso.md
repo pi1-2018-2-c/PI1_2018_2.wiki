@@ -7,6 +7,7 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.5 | Adição especificação do UC02 - Deletar Usuário | Vinícius Cantuária
 25/09/2018 | 0.6 | Correção da pré condição e fluxo principal do UC02 - Deletar Usuário | Vinícius Cantuária
 25/09/2018 | 0.7 | Adição especificação do UC03 - Visualizar Perfil | Vinícius Cantuária
+25/09/2018 | 0.8 | Adição especificação do UC04 - Editar Perfil | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
@@ -15,7 +16,7 @@ Identificador | Título
 [UC01](#uc01---criar-usuário) | Criar Usuário
 [UC02](#uc02---deletar-usuário) | Deletar Usuário
 [UC03](#uc03---visualizar-perfil) | Visualizar Perfil
-US04 | Editar Perfil
+[US04](#uc04---editar-perfil) | Editar Perfil
 US05 | Fazer Login
 US06 | Fazer Logout
 US07 | Criar Nova Senha
@@ -80,7 +81,7 @@ US14 | Informar Status do Medicamento
 ### 4 Fluxo Principal
   4.1 FP02 - Deletar Usuário
 
-  - O caso de uso começa quando uma pessoa deseja deletar o seu perfil do sistema.
+  - O caso de uso começa quando um usuário deseja deletar o seu perfil do sistema.
 
   1. Usuário clica na opção perfil.
   2. Sistema mostra o perfil do usuário.
@@ -115,7 +116,7 @@ US14 | Informar Status do Medicamento
 ### 4 Fluxo Principal
   4.1 FP03 - Visualizar Perfil
 
-  - O caso de uso começa quando uma pessoa deseja visualizar seu perfil no sistema.
+  - O caso de uso começa quando um usuário deseja visualizar seu perfil no sistema.
 
   1. Usuário clica na opção perfil.
   2. Sistema mostra o perfil do usuário.
@@ -123,6 +124,43 @@ US14 | Informar Status do Medicamento
 
 ### 5 Fluxo Alternativos
   - Não se aplica.
+
+### 6 Fluxo de Excessão
+  - Não se aplica.
+
+[retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
+
+# US04 - Editar Perfil
+
+### 1 Descrição
+  - O caso de uso começa quando um usuário deseja editar seu perfil no sistema.
+
+### 2 Atores
+  - Usuário
+
+### 3 Pré Condições
+  - Usuário deve está logado no sistema.
+
+### 4 Fluxo Principal
+  4.1 FP04 - Editar Perfil
+
+  - O caso de uso começa quando um usuário deseja editar seu perfil no sistema.
+
+  1. Usuário clica na opção perfil.
+  2. Sistema mostra o perfil do usuário.
+  3. Usuário clica na opção de editar perfil.
+  4. Sistema mostra campos do perfil para edição.
+  5. Usuário altera o que desejar.
+  6. Usuário confirma atualização do perfil. [FA02]
+  7. O caso de uso se encerra.
+
+### 5 Fluxo Alternativos
+  5.1 FA02 - Cancelar Atualização do Perfil
+
+  - Se no passo 6, do fluxo principal, o usuário cancelar a alteração, então
+
+  1. Sistema mostra o perfil do usuário.
+  2. O caso de uso se encerra.
 
 ### 6 Fluxo de Excessão
   - Não se aplica.
