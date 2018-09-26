@@ -215,7 +215,7 @@ UC14 | Informar Status do Medicamento
   - Usuário deve está logado no sistema.
 
 ### 4 Fluxo Principal
-  4.1 FP05 - Fazer Logout
+  4.1 FP06 - Fazer Logout
 
   - O caso de uso começa quando um usuário deseja sair do sistema.
 
