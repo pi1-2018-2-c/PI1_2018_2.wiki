@@ -8,7 +8,7 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.6 | Correção da pré condição e fluxo principal do UC02 - Deletar Usuário | Vinícius Cantuária
 25/09/2018 | 0.7 | Adição especificação do UC03, UC04, UC05 e UC06| Vinícius Cantuária
 25/09/2018 | 0.8 | Correção do fluxo principal do UC05 - Fazer Login | Vinícius Cantuária
-25/09/2018 | 0.9 | Adição especificação do UC07 - Criar Nova Senha | Vinícius Cantuária
+25/09/2018 | 0.9 | Adição especificação do UC07 e UC08 | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
@@ -21,13 +21,13 @@ Identificador | Título
 [UC05](#uc05---fazer-login) | Fazer Login
 [UC06](#uc06---fazer-logout) | Fazer Logout
 [UC07](#uc07---criar-nova-senha) | Criar Nova Senha
-UC08 | Cadastrar Medicamento
 UC09 | Restringir Horário da Medicação
 UC10 | Enviar Informações a Placa Raspberry
 UC11 | Receber Informações da Placa Raspberry
 UC12 | Contar Horário do Medicamento
 UC13 | Contar Quantidade de Medicamentos
 UC14 | Informar Status do Medicamento
+[UC08](#uc08---cadastrar-medicamento) | Cadastrar Novo Medicamento
 
 # Especificação
 
@@ -269,5 +269,46 @@ UC14 | Informar Status do Medicamento
 
   1. Sistema informa que o e-mail não está cadastrado.
   2. O caso de uso retorna para o passo 2.
+
+[retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
+
+# UC08 - Cadastrar Novo Medicamento
+
+### 1 Descrição
+  - O sistema deverá permitir que o usuário cadastre um novo medicamento
+
+### 2 Atores
+  - Usuário
+
+### 3 Pré Condições
+  - Usuário deve está logado no sistema.
+
+### 4 Fluxo Principal
+  4.1 FP08 - Editar Perfil
+
+  - O caso de uso começa quando um usuário deseja adicionar um novo medicamento no sistema.
+
+  1. Usuário clica na opção medicamentos.
+  2. Sistema mostra os medicamentos cadastrados.
+  3. Usuário clica na opção de adicionar medicamentos.
+  4. Sistema mostra campos que devem ser preenchidos com as informações do medicamento.
+  5. Usuário insere informações do medicamento.
+  6. Usuário confirma adição do medicamento.
+  7. O caso de uso se encerra.
+
+### 5 Fluxo Alternativos
+  5.1 FA04 - Cancelar Adição de Novo Medicamento
+
+  - Se no passo 6, do fluxo principal, o usuário cancelar a adição, então
+
+  1. O caso de uso retorna para o passo 2.
+
+### 6 Fluxo de Excessão
+  6.1 FE04 - Falta de Informações do Medicamento
+
+  - Se no passo 6, do fluxo principal, o usuário não colocar alguma informação do medicamento, então
+
+  1. Sistema informa que o medicamento não pode ser cadastro por falta de informação.
+  2. O caso de uso retorna para o passo 5.
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
