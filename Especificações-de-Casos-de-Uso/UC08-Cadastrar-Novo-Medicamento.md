@@ -39,4 +39,4 @@ Data | Versão | Descrição | Responsáveis
   1. Sistema informa que o medicamento não pode ser cadastro por falta de informação.
   2. O caso de uso retorna para o passo 5.
 
-[retornar a tabela dos casos de uso](Especificações-de-Casos-de-Uso#tabela-dos-casos-de-uso)
+[retornar a tabela dos casos de uso](Especificações-de-Casos-de-Uso#tabela-de-casos-de-uso)
