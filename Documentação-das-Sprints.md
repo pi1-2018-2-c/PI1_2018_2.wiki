@@ -175,6 +175,7 @@ Issue | Descrição | Status | Pontuação
 [5](https://github.com/zero101010/PI1_2018_2/issues/5) | Documentação EAP. | NOVO | 3 
 [6](https://github.com/zero101010/PI1_2018_2/issues/6) | Definição do Escopo. | NOVO | 3
 [7](https://github.com/zero101010/PI1_2018_2/issues/7) | Refinamento de requisitos. | DIVIDA | 3
+[12](https://github.com/zero101010/PI1_2018_2/issues/12) | Criar cronograma. | NOVO | -
 
 ## Focos de melhoria
 
