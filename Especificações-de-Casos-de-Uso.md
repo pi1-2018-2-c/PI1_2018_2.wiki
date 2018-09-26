@@ -8,7 +8,8 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.6 | Correção da pré condição e fluxo principal do UC02 - Deletar Usuário | Vinícius Cantuária
 25/09/2018 | 0.7 | Adição especificação do UC03 - Visualizar Perfil | Vinícius Cantuária
 25/09/2018 | 0.8 | Adição especificação do UC04 - Editar Perfil | Vinícius Cantuária
-25/09/2018 | 0.8 | Adição especificação do UC05 - Fazer Login | Vinícius Cantuária
+25/09/2018 | 0.9 | Adição especificação do UC05 - Fazer Login | Vinícius Cantuária
+25/09/2018 | 0.10 | Adição especificação do UC06 - Fazer Logout | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
@@ -19,7 +20,7 @@ Identificador | Título
 [UC03](#uc03---visualizar-perfil) | Visualizar Perfil
 [UC04](#uc04---editar-perfil) | Editar Perfil
 [UC05](#uc05---fazer-login) | Fazer Login
-UC06 | Fazer Logout
+[UC06](#uc06---fazer-logout) | Fazer Logout
 UC07 | Criar Nova Senha
 UC08 | Cadastrar Medicamento
 UC09 | Restringir Horário da Medicação
@@ -199,5 +200,32 @@ UC14 | Informar Status do Medicamento
 
   1. Sistema informa que usuário não está cadastrado.
   2. O caso de uso retorna para o passo 2.
+
+[retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
+
+# UC06 - Fazer Logout
+
+### 1 Descrição
+  - O sistema deverá permitir que um usuário existente faça logout na aplicação.
+
+### 2 Atores
+  - Usuário
+
+### 3 Pré Condições
+  - Usuário deve está logado no sistema.
+
+### 4 Fluxo Principal
+  4.1 FP05 - Fazer Logout
+
+  - O caso de uso começa quando um usuário deseja sair do sistema.
+
+  1. Usuário clica na opção logout.
+  2. O caso de uso se encerra.
+
+### 5 Fluxo Alternativos
+  - Não se aplica.
+
+### 6 Fluxo de Excessão
+  - Não se aplica.
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
