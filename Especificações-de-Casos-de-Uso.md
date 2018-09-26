@@ -9,6 +9,7 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.7 | Adição especificação do UC03, UC04, UC05 e UC06| Vinícius Cantuária
 25/09/2018 | 0.8 | Correção do fluxo principal do UC05 - Fazer Login | Vinícius Cantuária
 25/09/2018 | 0.9 | Adição especificação do UC07 e UC08 | Vinícius Cantuária
+25/09/2018 | 0.10 | Adição fluxos de excessões no UC01 e UC05 | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
@@ -64,6 +65,13 @@ UC14 | Informar Status do Medicamento
   - Se no passo 3, do fluxo principal, o usuário colocar informações de um usuário já cadastrado, então
 
   1. Sistema informa que usuário já é cadastrado.
+  2. O caso de uso retorna para o passo 3.
+
+  6.2 FE02 - Falta informação de Cadastro
+
+  - Se no passo 5, do fluxo principal, o usuário não colocar alguma informação de cadastro, então
+
+  1. Sistema informa qual informação de cadastro está faltando.
   2. O caso de uso retorna para o passo 3.
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
@@ -194,11 +202,18 @@ UC14 | Informar Status do Medicamento
   - Não se aplica.
 
 ### 6 Fluxo de Excessão
-  6.1 FE02 - Usuário não está cadastrado
+  6.1 FE03 - Usuário não está cadastrado
 
   - Se no passo 3, do fluxo principal, o usuário colocar informações de um usuário não cadastrado, então
 
   1. Sistema informa que usuário não está cadastrado.
+  2. O caso de uso retorna para o passo 2.
+
+  6.2 FE04 - Falta informação de Autenticação
+
+  - Se no passo 4, do fluxo principal, o usuário não colocar alguma informação de autenticação, então
+
+  1. Sistema informa qual informação de autenticação está faltando.
   2. O caso de uso retorna para o passo 2.
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
@@ -263,7 +278,7 @@ UC14 | Informar Status do Medicamento
   1. O caso de uso retorna para o passo 2.
 
 ### 6 Fluxo de Excessão
-  6.1 FE03 - Usuário não está cadastrado
+  6.1 FE05 - Usuário não está cadastrado
 
   - Se no passo 5, do fluxo principal, o usuário colocar um e-mail de um usuário não cadastrado, então
 
@@ -304,7 +319,7 @@ UC14 | Informar Status do Medicamento
   1. O caso de uso retorna para o passo 2.
 
 ### 6 Fluxo de Excessão
-  6.1 FE04 - Falta de Informações do Medicamento
+  6.1 FE06 - Falta de Informações do Medicamento
 
   - Se no passo 6, do fluxo principal, o usuário não colocar alguma informação do medicamento, então
 
