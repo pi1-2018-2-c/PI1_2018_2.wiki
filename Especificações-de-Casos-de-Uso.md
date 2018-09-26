@@ -1,13 +1,14 @@
 Data | Versão | Descrição | Responsáveis
 -- | -- | -- | --
 25/09/2018 | 0.1 | Adição da tabela do casos de uso | Vinícius Cantuária
-25/09/2018 | 0.2 | Adição novo caso de uso, US07 - Criar Nova Senha | Vinícius Cantuária
+25/09/2018 | 0.2 | Adição novo caso de uso, UC07 - Criar Nova Senha | Vinícius Cantuária
 25/09/2018 | 0.3 | Adição especificação do UC01 - Criar Usuário | Vinícius Cantuária
 25/09/2018 | 0.4 | Correção do fluxo principal do UC01 - Criar Usuário | Vinícius Cantuária
 25/09/2018 | 0.5 | Adição especificação do UC02 - Deletar Usuário | Vinícius Cantuária
 25/09/2018 | 0.6 | Correção da pré condição e fluxo principal do UC02 - Deletar Usuário | Vinícius Cantuária
 25/09/2018 | 0.7 | Adição especificação do UC03 - Visualizar Perfil | Vinícius Cantuária
 25/09/2018 | 0.8 | Adição especificação do UC04 - Editar Perfil | Vinícius Cantuária
+25/09/2018 | 0.8 | Adição especificação do UC05 - Fazer Login | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
@@ -17,7 +18,7 @@ Identificador | Título
 [UC02](#uc02---deletar-usuário) | Deletar Usuário
 [UC03](#uc03---visualizar-perfil) | Visualizar Perfil
 [UC04](#uc04---editar-perfil) | Editar Perfil
-UC05 | Fazer Login
+[UC05](#uc05---fazer-login) | Fazer Login
 UC06 | Fazer Logout
 UC07 | Criar Nova Senha
 UC08 | Cadastrar Medicamento
@@ -130,7 +131,7 @@ UC14 | Informar Status do Medicamento
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
 
-# US04 - Editar Perfil
+# UC04 - Editar Perfil
 
 ### 1 Descrição
   - O caso de uso começa quando um usuário deseja editar seu perfil no sistema.
@@ -164,5 +165,39 @@ UC14 | Informar Status do Medicamento
 
 ### 6 Fluxo de Excessão
   - Não se aplica.
+
+[retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
+
+# UC05 - Fazer Login
+
+### 1 Descrição
+  - O sistema deverá permitir que um usuário existente faça login na aplicação.
+
+### 2 Atores
+  - Usuário
+
+### 3 Pré Condições
+  - Usuário está cadastrado no sistema.
+
+### 4 Fluxo Principal
+  4.1 FP05 - Fazer Login
+
+  - O caso de uso começa quando um usuário deseja entrar no sistema.
+
+  1. Usuário acessa a opção de login.
+  2. Usuário coloca seu e-mail e sua senha.
+  3. Usuário clica em fazer login.
+  4. O caso de uso se encerra.
+
+### 5 Fluxo Alternativos
+  - Não se aplica.
+
+### 6 Fluxo de Excessão
+  6.1 FE02 - Usuário não está cadastrado
+
+  - Se no passo 2, do fluxo principal, o usuário colocar informações de um usuário não cadastrado, então
+
+  1. Sistema informa que usuário não está cadastrado.
+  2. O caso de uso retorna para o passo 2.
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
