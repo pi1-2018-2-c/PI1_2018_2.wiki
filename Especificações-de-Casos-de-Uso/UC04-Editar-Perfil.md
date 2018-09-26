@@ -1,9 +1,10 @@
 Data | Versão | Descrição | Responsáveis
 -- | -- | -- | --
 25/09/2018 | 0.1 | Adição das especificações | Vinícius Cantuária
+26/09/2018 | 0.1 | Correção da descrição | Vinícius Cantuária
 
 ### 1 Descrição
-  - O caso de uso começa quando um usuário deseja editar seu perfil no sistema.
+  - O sistema deverá permitir que o usuário edite seu perfil.
 
 ### 2 Atores
   - Usuário
