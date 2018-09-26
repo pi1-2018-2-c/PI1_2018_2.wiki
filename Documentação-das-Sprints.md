@@ -51,9 +51,9 @@ O planejamento da sprint foi feito a partir do problema proposto pela PO. No qua
 
 ## 4. Backlog da Sprint
 
-Issue | Descrição | Status
--- | -- | --
-00 | editar quando tiver issues | NOVO ou DIVIDA
+Issue | Descrição | Status | Pontuação
+-- | -- | -- | -- 
+[0](https://github.com/zero101010/PI1_2018_2/issues/1) | Definição do projeto. | NOVO | 3
 
 ## Focos de melhoria
 
