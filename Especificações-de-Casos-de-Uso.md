@@ -6,12 +6,9 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.4 | Correção do fluxo principal do UC01 - Criar Usuário | Vinícius Cantuária
 25/09/2018 | 0.5 | Adição especificação do UC02 - Deletar Usuário | Vinícius Cantuária
 25/09/2018 | 0.6 | Correção da pré condição e fluxo principal do UC02 - Deletar Usuário | Vinícius Cantuária
-25/09/2018 | 0.7 | Adição especificação do UC03 - Visualizar Perfil | Vinícius Cantuária
-25/09/2018 | 0.8 | Adição especificação do UC04 - Editar Perfil | Vinícius Cantuária
-25/09/2018 | 0.9 | Adição especificação do UC05 - Fazer Login | Vinícius Cantuária
-25/09/2018 | 0.10 | Adição especificação do UC06 - Fazer Logout | Vinícius Cantuária
-25/09/2018 | 0.11 | Correção do fluxo principal do UC05 - Fazer Login | Vinícius Cantuária
-25/09/2018 | 0.12 | Adição especificação do UC07 - Criar Nova Senha | Vinícius Cantuária
+25/09/2018 | 0.7 | Adição especificação do UC03, UC04, UC05 e UC06| Vinícius Cantuária
+25/09/2018 | 0.8 | Correção do fluxo principal do UC05 - Fazer Login | Vinícius Cantuária
+25/09/2018 | 0.9 | Adição especificação do UC07 - Criar Nova Senha | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
