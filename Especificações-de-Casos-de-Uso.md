@@ -10,7 +10,8 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.8 | Correção do fluxo principal do UC05 - Fazer Login | Vinícius Cantuária
 25/09/2018 | 0.9 | Adição especificação do UC07 e UC08 | Vinícius Cantuária
 25/09/2018 | 0.10 | Adição fluxos de excessões no UC01 e UC05 | Vinícius Cantuária
-25/09/2018 | 0.11 | Adição novos casos de uso | Vinícius Cantuária
+25/09/2018 | 0.11 | Adição novos casos de uso na tabela | Vinícius Cantuária
+26/09/2018 | 0.12 | Adição especificação do UC09 - Visualizar Medicamentos | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
@@ -24,7 +25,7 @@ Identificador | Título
 [UC06](#uc06---fazer-logout) | Fazer Logout
 [UC07](#uc07---criar-nova-senha) | Criar Nova Senha
 [UC08](#uc08---cadastrar-medicamento) | Cadastrar Novo Medicamento
-UC09 | Visualizar Medicamentos
+[UC09](#uc09---visualizar-medicamentos) | Visualizar Medicamentos
 UC10 | Editar Medicamentos
 UC11 | Deletar Medicamentos
 UC12 | Restringir Horário da Medicação
@@ -294,7 +295,7 @@ UC17 | Informar Status do Medicamento
 ## UC08 - Cadastrar Novo Medicamento
 
 ### 1 Descrição
-  - O sistema deverá permitir que o usuário cadastre um novo medicamento
+  - O sistema deverá permitir que o usuário cadastre um novo medicamento.
 
 ### 2 Atores
   - Usuário
@@ -329,5 +330,33 @@ UC17 | Informar Status do Medicamento
 
   1. Sistema informa que o medicamento não pode ser cadastro por falta de informação.
   2. O caso de uso retorna para o passo 5.
+
+[retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
+
+## UC09 | Visualizar Medicamentos
+
+### 1 Descrição
+  - O sistema deverá permitir que o usuário visualize todos os medicamentos cadastrados.
+
+### 2 Atores
+  - Usuário
+
+### 3 Pré Condições
+  - Usuário deve está logado no sistema.
+
+### 4 Fluxo Principal
+  4.1 FP09 - Visualizar Medicamentos
+
+  - O caso de uso começa quando um usuário deseja visualizar seu medicamentos no sistema.
+
+  1. Usuário clica na opção medicamentos.
+  2. Sistema mostra os medicamentos do usuário.
+  3. O caso de uso se encerra.
+
+### 5 Fluxo Alternativos
+  - Não se aplica.
+
+### 6 Fluxo de Excessão
+  - Não se aplica.
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
