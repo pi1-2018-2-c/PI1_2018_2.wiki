@@ -10,6 +10,7 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.8 | Adição especificação do UC04 - Editar Perfil | Vinícius Cantuária
 25/09/2018 | 0.9 | Adição especificação do UC05 - Fazer Login | Vinícius Cantuária
 25/09/2018 | 0.10 | Adição especificação do UC06 - Fazer Logout | Vinícius Cantuária
+25/09/2018 | 0.11 | Correção do fluxo principal do UC05 - Fazer Login | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
@@ -186,9 +187,10 @@ UC14 | Informar Status do Medicamento
   - O caso de uso começa quando um usuário deseja entrar no sistema.
 
   1. Usuário acessa a opção de login.
-  2. Usuário coloca seu e-mail e sua senha.
-  3. Usuário clica em fazer login.
-  4. O caso de uso se encerra.
+  2. Sistema pede dados de autenticação.
+  3. Usuário coloca seu e-mail e sua senha.
+  4. Usuário clica em fazer login.
+  5. O caso de uso se encerra.
 
 ### 5 Fluxo Alternativos
   - Não se aplica.
@@ -196,7 +198,7 @@ UC14 | Informar Status do Medicamento
 ### 6 Fluxo de Excessão
   6.1 FE02 - Usuário não está cadastrado
 
-  - Se no passo 2, do fluxo principal, o usuário colocar informações de um usuário não cadastrado, então
+  - Se no passo 3, do fluxo principal, o usuário colocar informações de um usuário não cadastrado, então
 
   1. Sistema informa que usuário não está cadastrado.
   2. O caso de uso retorna para o passo 2.
