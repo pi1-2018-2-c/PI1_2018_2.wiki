@@ -18,7 +18,7 @@ Identificador | Título
 [UC05](UC05-Fazer-Login) | Fazer Login
 [UC06](UC06-Fazer-Logout) | Fazer Logout
 [UC07](UC07-Criar-Nova-Senha) | Criar Nova Senha
-[UC08](UC08-Cadastrar-Medicamento) | Cadastrar Novo Medicamento
+[UC08](UC08-Cadastrar-Novo-Medicamento) | Cadastrar Novo Medicamento
 [UC09](UC09-Visualizar-Medicamentos) | Visualizar Medicamentos
 UC10 | Editar Medicamentos
 UC11 | Deletar Medicamentos
