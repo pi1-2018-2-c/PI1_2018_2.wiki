@@ -44,4 +44,4 @@ Data | Versão | Descrição | Responsáveis
   1. Sistema informa qual informação de cadastro está faltando.
   2. O caso de uso retorna para o passo 3.
 
-[retornar a tabela dos casos de uso](Especificações-de-Casos-de-Uso#tabela-de-casos-de-uso)
+[retornar a tabela de casos de uso](Especificações-de-Casos-de-Uso#tabela-de-casos-de-uso)
