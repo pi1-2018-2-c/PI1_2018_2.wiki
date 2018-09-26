@@ -115,7 +115,7 @@ UC17 | Informar Status do Medicamento
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
 
-# UC03 - Visualizar Perfil
+## UC03 - Visualizar Perfil
 
 ### 1 Descrição
   - O sistema deverá permitir que o usuário visualize seu perfil.
@@ -143,7 +143,7 @@ UC17 | Informar Status do Medicamento
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
 
-# UC04 - Editar Perfil
+## UC04 - Editar Perfil
 
 ### 1 Descrição
   - O caso de uso começa quando um usuário deseja editar seu perfil no sistema.
@@ -180,7 +180,7 @@ UC17 | Informar Status do Medicamento
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
 
-# UC05 - Fazer Login
+## UC05 - Fazer Login
 
 ### 1 Descrição
   - O sistema deverá permitir que um usuário existente faça login na aplicação.
@@ -222,7 +222,7 @@ UC17 | Informar Status do Medicamento
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
 
-# UC06 - Fazer Logout
+## UC06 - Fazer Logout
 
 ### 1 Descrição
   - O sistema deverá permitir que um usuário existente faça logout na aplicação.
@@ -249,7 +249,7 @@ UC17 | Informar Status do Medicamento
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
 
-# UC07 - Criar Nova Senha
+## UC07 - Criar Nova Senha
 
 ### 1 Descrição
   - O sistema deverá permitir a criação de uma nova senha para usuários para cadastrados que tenham esquecido sua senha antiga.
@@ -291,7 +291,7 @@ UC17 | Informar Status do Medicamento
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
 
-# UC08 - Cadastrar Novo Medicamento
+## UC08 - Cadastrar Novo Medicamento
 
 ### 1 Descrição
   - O sistema deverá permitir que o usuário cadastre um novo medicamento
