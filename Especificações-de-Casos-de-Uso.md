@@ -6,6 +6,7 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.4 | Correção do fluxo principal do UC01 - Criar Usuário | Vinícius Cantuária
 25/09/2018 | 0.5 | Adição especificação do UC02 - Deletar Usuário | Vinícius Cantuária
 25/09/2018 | 0.6 | Correção da pré condição e fluxo principal do UC02 - Deletar Usuário | Vinícius Cantuária
+25/09/2018 | 0.7 | Adição especificação do UC03 - Visualizar Perfil | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
@@ -13,7 +14,7 @@ Identificador | Título
 -- | --
 [UC01](#uc01---criar-usuário) | Criar Usuário
 [UC02](#uc02---deletar-usuário) | Deletar Usuário
-UC03 | Visualizar Perfil
+[UC03](#uc03---visualizar-perfil) | Visualizar Perfil
 US04 | Editar Perfil
 US05 | Fazer Login
 US06 | Fazer Logout
@@ -100,9 +101,30 @@ US14 | Informar Status do Medicamento
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
 
-  - Se no passo 2, do fluxo principal, o usuário colocar informações de um usuário não cadastrado, então
+# UC03 - Visualizar Perfil
 
-  1. Sistema informa que usuário não está cadastrado.
-  2. O caso de uso retorna para o passo 2.
+### 1 Descrição
+  - O sistema deverá permitir que o usuário visualize seu perfil.
+
+### 2 Atores
+  - Usuário
+
+### 3 Pré Condições
+  - Usuário deve está logado no sistema.
+
+### 4 Fluxo Principal
+  4.1 FP03 - Visualizar Perfil
+
+  - O caso de uso começa quando uma pessoa deseja visualizar seu perfil no sistema.
+
+  1. Usuário clica na opção perfil.
+  2. Sistema mostra o perfil do usuário.
+  3. O caso de uso se encerra.
+
+### 5 Fluxo Alternativos
+  - Não se aplica.
+
+### 6 Fluxo de Excessão
+  - Não se aplica.
 
 [retornar a tabela dos casos de uso](#tabela-dos-casos-de-uso)
