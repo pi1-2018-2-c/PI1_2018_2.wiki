@@ -10,6 +10,7 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.8 | Correção do fluxo principal do UC05 - Fazer Login | Vinícius Cantuária
 25/09/2018 | 0.9 | Adição especificação do UC07 e UC08 | Vinícius Cantuária
 25/09/2018 | 0.10 | Adição fluxos de excessões no UC01 e UC05 | Vinícius Cantuária
+25/09/2018 | 0.11 | Adição novos casos de uso | Vinícius Cantuária
 
 # Tabela dos Casos de Uso
 
@@ -22,13 +23,16 @@ Identificador | Título
 [UC05](#uc05---fazer-login) | Fazer Login
 [UC06](#uc06---fazer-logout) | Fazer Logout
 [UC07](#uc07---criar-nova-senha) | Criar Nova Senha
-UC09 | Restringir Horário da Medicação
-UC10 | Enviar Informações a Placa Raspberry
-UC11 | Receber Informações da Placa Raspberry
-UC12 | Contar Horário do Medicamento
-UC13 | Contar Quantidade de Medicamentos
-UC14 | Informar Status do Medicamento
 [UC08](#uc08---cadastrar-medicamento) | Cadastrar Novo Medicamento
+UC09 | Visualizar Medicamentos
+UC10 | Editar Medicamentos
+UC11 | Deletar Medicamentos
+UC12 | Restringir Horário da Medicação
+UC13 | Enviar Informações a Placa Raspberry
+UC14 | Receber Informações da Placa Raspberry
+UC15 | Contar Horário do Medicamento
+UC16 | Contar Quantidade de Medicamentos
+UC17 | Informar Status do Medicamento
 
 # Especificação
 
