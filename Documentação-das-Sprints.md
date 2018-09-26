@@ -4,9 +4,10 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.2 | Adição da documentação da sprint 1 | Fabiana Ribas
 25/09/2018 | 0.3 | Adição da documentação da sprint 2 | Fabiana Ribas
 25/09/2018 | 0.4 | Adição da documentação da sprint 3 | Fabiana Ribas
-25/09/2018 | 0.5 | Adição do BackLog da sprint 0 | Fabiana Ribas
-25/09/2018 | 0.5 | Adição do BackLog da sprint 0 | Fabiana Ribas
-25/09/2018 | 0.5 | Adição do BackLog da sprint 0 | Fabiana Ribas
+26/09/2018 | 0.5 | Adição do BackLog da sprint 0 | Fabiana Ribas
+26/09/2018 | 0.6 | Adição do BackLog da sprint 1 | Fabiana Ribas
+26/09/2018 | 0.7 | Adição do BackLog da sprint 2 | Fabiana Ribas
+26/09/2018 | 0.8 | Adição do BackLog da sprint 3 | Fabiana Ribas
 
 
 ***
@@ -56,7 +57,7 @@ O planejamento da sprint foi feito a partir do problema proposto pela PO. No qua
 
 Issue | Descrição | Status | Pontuação
 -- | -- | -- | -- 
-[0](https://github.com/zero101010/PI1_2018_2/issues/1) | Definição do projeto. | NOVO | 3
+[1](https://github.com/zero101010/PI1_2018_2/issues/1) | Definição do projeto. | NOVO | 3
 
 ## Focos de melhoria
 
@@ -109,9 +110,11 @@ O planejamento da sprint foi feito com informação escassa sobre o tema, e com 
 
 ## 4. Backlog da Sprint
 
-Issue | Descrição | Status
--- | -- | --
-00 | editar quando tiver issues | NOVO ou DIVIDA
+Issue | Descrição | Status | Pontuação
+-- | -- | -- | -- 
+[2](https://github.com/zero101010/PI1_2018_2/issues/2) | Iniciar Documento de Arquitetura. | NOVO | - 
+[3](https://github.com/zero101010/PI1_2018_2/issues/2) | Elicitação de requisitos. | NOVO | 3
+[4](https://github.com/zero101010/PI1_2018_2/issues/4) | Quadro de conhecimento. | NOVO | 3
 
 ## Focos de melhoria
 
@@ -167,9 +170,11 @@ O planejamento da sprint foi feito com mais informações levantadas pelos integ
 
 ## 4. Backlog da Sprint
 
-Issue | Descrição | Status
--- | -- | --
-00 | editar quando tiver issues | NOVO ou DIVIDA 
+Issue | Descrição | Status | Pontuação
+-- | -- | -- | -- 
+[5](https://github.com/zero101010/PI1_2018_2/issues/5) | Documentação EAP. | NOVO | 3 
+[6](https://github.com/zero101010/PI1_2018_2/issues/6) | Definição do Escopo. | NOVO | 3
+[7](https://github.com/zero101010/PI1_2018_2/issues/7) | Refinamento de requisitos. | DIVIDA | 3
 
 ## Focos de melhoria
 
@@ -224,9 +229,12 @@ Por isso, foi decidido que na semana o Time se reunirá para refatorar e fazer o
 
 ## 4. Backlog da Sprint
 
-Issue | Descrição | Status
--- | -- | --
-00 | editar quando tiver issues | NOVO ou DIVIDA 
+Issue | Descrição | Status | Pontuação
+-- | -- | -- | -- 
+[8](https://github.com/zero101010/PI1_2018_2/issues/8) | Definição do ambiente de desenvolvimento. | NOVO | 8
+[9](https://github.com/zero101010/PI1_2018_2/issues/9) | Definição do Road Map. | NOVO | 3
+[10](https://github.com/zero101010/PI1_2018_2/issues/10) | Documentação TAP. | DIVIDA | 5
+[11](https://github.com/zero101010/PI1_2018_2/issues/11) | Refatoração de Documentação. | DIVIDA | 5
 
 ## Focos de melhoria
 
