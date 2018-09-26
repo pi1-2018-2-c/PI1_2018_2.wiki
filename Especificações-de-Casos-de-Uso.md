@@ -16,17 +16,17 @@ Identificador | Título
 [UC01](#uc01---criar-usuário) | Criar Usuário
 [UC02](#uc02---deletar-usuário) | Deletar Usuário
 [UC03](#uc03---visualizar-perfil) | Visualizar Perfil
-[US04](#uc04---editar-perfil) | Editar Perfil
-US05 | Fazer Login
-US06 | Fazer Logout
-US07 | Criar Nova Senha
-US08 | Cadastrar Medicamento
-US09 | Restringir Horário da Medicação
-US10 | Enviar Informações a Placa Raspberry
-US11 | Receber Informações da Placa Raspberry
-US12 | Contar Horário do Medicamento
-US13 | Contar Quantidade de Medicamentos
-US14 | Informar Status do Medicamento
+[UC04](#uc04---editar-perfil) | Editar Perfil
+UC05 | Fazer Login
+UC06 | Fazer Logout
+UC07 | Criar Nova Senha
+UC08 | Cadastrar Medicamento
+UC09 | Restringir Horário da Medicação
+UC10 | Enviar Informações a Placa Raspberry
+UC11 | Receber Informações da Placa Raspberry
+UC12 | Contar Horário do Medicamento
+UC13 | Contar Quantidade de Medicamentos
+UC14 | Informar Status do Medicamento
 
 # Especificação
 
