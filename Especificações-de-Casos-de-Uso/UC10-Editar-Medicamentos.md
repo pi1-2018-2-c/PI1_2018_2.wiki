@@ -10,10 +10,10 @@ Data | Versão | Descrição | Responsáveis
 
 ### 3 Pré Condições
   - Usuário deve está logado no sistema.
-  - Usuário deve ter medicamentos cadastrados
+  - Usuário deve ter medicamentos cadastrados.
 
 ### 4 Fluxo Principal
-  4.1 FP04 - Editar Perfil
+  4.1 FP10 - Editar Perfil
 
   - O caso de uso começa quando um usuário deseja editar seus medicamentos no sistema.
 
