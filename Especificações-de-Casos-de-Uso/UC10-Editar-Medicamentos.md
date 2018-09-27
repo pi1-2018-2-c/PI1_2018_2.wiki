@@ -35,7 +35,7 @@ Data | Versão | Descrição | Responsáveis
   1. Sistema mostra informações do medicamento.
   2. O caso de uso se encerra.
 
-### 6 Fluxo de Excessão
+### 6 Fluxo de Exceção
   - Não se aplica.
 
 [retornar a tabela de casos de uso](Especificações-de-Casos-de-Uso#tabela-de-casos-de-uso)

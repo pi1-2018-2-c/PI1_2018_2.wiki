@@ -29,7 +29,7 @@ Data | Versão | Descrição | Responsáveis
 ### 5 Fluxo Alternativos
   - Não se aplica.
 
-### 6 Fluxo de Excessão
+### 6 Fluxo de Exceção
   6.1 FE01 - Usuário já cadastrado
 
   - Se no passo 3, do fluxo principal, o usuário colocar informações de um usuário já cadastrado, então

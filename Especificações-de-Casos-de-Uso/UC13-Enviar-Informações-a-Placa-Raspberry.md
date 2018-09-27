@@ -23,7 +23,7 @@ Data | Versão | Descrição | Responsáveis
 ### 5 Fluxo Alternativos
   - Não se aplica.
 
-### 6 Fluxo de Excessão
+### 6 Fluxo de Exceção
   6.1 FE07 - Falha na Comunicação com a Placa Raspberry
 
   - Se no passo 1, do fluxo principal, o sistema não conseguir se comunicar com a placa raspberry, então

@@ -31,7 +31,7 @@ Data | Versão | Descrição | Responsáveis
 
   1. O caso de uso retorna para o passo 2.
 
-### 6 Fluxo de Excessão
+### 6 Fluxo de Exceção
   6.1 FE06 - Falta de Informações do Medicamento
 
   - Se no passo 6, do fluxo principal, o usuário não colocar alguma informação do medicamento, então

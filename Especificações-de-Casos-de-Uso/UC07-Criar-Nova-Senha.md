@@ -32,7 +32,7 @@ Data | Versão | Descrição | Responsáveis
 
   1. O caso de uso retorna para o passo 2.
 
-### 6 Fluxo de Excessão
+### 6 Fluxo de Exceção
   6.1 FE05 - Usuário não está cadastrado
 
   - Se no passo 5, do fluxo principal, o usuário colocar um e-mail de um usuário não cadastrado, então

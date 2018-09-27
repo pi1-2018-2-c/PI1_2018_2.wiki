@@ -22,7 +22,7 @@ Data | Versão | Descrição | Responsáveis
 ### 5 Fluxo Alternativos
   - Não se aplica.
 
-### 6 Fluxo de Excessão
+### 6 Fluxo de Exceção
   - Não se aplica.
 
 [retornar a tabela de casos de uso](Especificações-de-Casos-de-Uso#tabela-de-casos-de-uso)
