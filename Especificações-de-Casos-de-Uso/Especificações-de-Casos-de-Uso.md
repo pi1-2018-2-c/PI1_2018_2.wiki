@@ -23,7 +23,7 @@ Identificador | Título
 [UC10](UC10-Editar-Medicamentos) | Editar Medicamentos
 [UC11](UC11-Deletar-Medicamentos) | Deletar Medicamentos
 [UC12](UC12-Restringir-Horário-da-Medicação) | Restringir Horário da Medicação
-UC13 | Enviar Informações a Placa Raspberry
+[UC13](UC13-Enviar-Informações-a-Placa-Raspberry) | Enviar Informações a Placa Raspberry
 UC14 | Receber Informações da Placa Raspberry
 UC15 | Contar Horário do Medicamento
 UC16 | Contar Quantidade de Medicamentos
