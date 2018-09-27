@@ -1,9 +1,10 @@
 Data | Versão | Descrição | Responsáveis
 -- | -- | -- | --
 26/09/2018 | 0.1 | Adição das especificações | Vinícius Cantuária
+27/09/2018 | 0.2 | Correção das especificações | Vinícius Cantuária
 
 ### 1 Descrição
-  - O sistema deverá enviar informações a placa raspberry.
+  - O sistema deverá receber informações da placa raspberry.
 
 ### 2 Atores
   - Não se aplica.
@@ -12,9 +13,9 @@ Data | Versão | Descrição | Responsáveis
   - Placa raspberry deve está sincronizada com o usuário.
 
 ### 4 Fluxo Principal
-  4.1 FP14 - Enviar Informações a Placa Raspberry
+  4.1 FP14 - Receber Informações da Placa Raspberry
 
-  - O caso de uso começa quando o usuário fizer alguma modificação nas informações do medicamento.
+  - O caso de uso começa quando o usuário retirar algum medicamento.
 
   1. Sistema confirma sincronização com a placa raspberry.
   2. Sistema envia as atualizações dos medicamentos.
