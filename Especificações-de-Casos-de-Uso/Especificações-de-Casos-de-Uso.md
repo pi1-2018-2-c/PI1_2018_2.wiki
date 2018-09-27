@@ -20,7 +20,7 @@ Identificador | Título
 [UC07](UC07-Criar-Nova-Senha) | Criar Nova Senha
 [UC08](UC08-Cadastrar-Novo-Medicamento) | Cadastrar Novo Medicamento
 [UC09](UC09-Visualizar-Medicamentos) | Visualizar Medicamentos
-[UC10](#UC10-Editar-Medicamentos) | Editar Medicamentos
+[UC10](UC10-Editar-Medicamentos) | Editar Medicamentos
 UC11 | Deletar Medicamentos
 UC12 | Restringir Horário da Medicação
 UC13 | Enviar Informações a Placa Raspberry
