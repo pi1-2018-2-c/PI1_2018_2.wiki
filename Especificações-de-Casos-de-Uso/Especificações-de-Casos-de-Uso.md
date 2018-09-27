@@ -3,6 +3,7 @@ Data | Versão | Descrição | Responsáveis
 25/09/2018 | 0.1 | Adição da tabela do casos de uso | Vinícius Cantuária
 25/09/2018 | 0.2 | Adição novos casos de uso na tabela | Vinícius Cantuária
 26/09/2018 | 0.3 | Adição de sobre o documento | Vinícius Cantuária
+27/09/2018 | 0.4 | Remoção do caso de uso de contar horário | Vinícius Cantuária
 
 # Sobre
 Especificações de Casos de Uso é um documento em que é feito o detalhamento dos casos de uso do sistema, de modo a esclarecer os seus funcionamentos com os seus atores, suas pré condições e seus fluxos principais, alternativos e de excessões.
@@ -25,6 +26,5 @@ Identificador | Título
 [UC12](UC12-Restringir-Horário-da-Medicação) | Restringir Horário da Medicação
 [UC13](UC13-Enviar-Informações-a-Placa-Raspberry) | Enviar Informações a Placa Raspberry
 [UC14](UC14-Receber-Informações-da-Placa-Raspberry) | Receber Informações da Placa Raspberry
-UC15 | Contar Horário do Medicamento
-UC16 | Contar Quantidade de Medicamentos
-UC17 | Informar Status do Medicamento
+UC15 | Contar Quantidade de Medicamentos
+UC16 | Informar Status do Medicamento
