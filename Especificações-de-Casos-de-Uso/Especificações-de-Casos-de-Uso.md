@@ -27,4 +27,4 @@ Identificador | Título
 [UC13](UC13-Enviar-Informações-a-Placa-Raspberry) | Enviar Informações a Placa Raspberry
 [UC14](UC14-Receber-Informações-da-Placa-Raspberry) | Receber Informações da Placa Raspberry
 [UC15](UC15-Contar-Quantidade-de-Medicamentos) | Contar Quantidade de Medicamentos
-UC16 | Informar Status do Medicamento
+[UC16](UC16-Informar-Status-do-Medicamento) | Informar Status do Medicamento
