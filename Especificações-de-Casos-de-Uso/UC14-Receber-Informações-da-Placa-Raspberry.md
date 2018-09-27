@@ -2,6 +2,7 @@ Data | Versão | Descrição | Responsáveis
 -- | -- | -- | --
 26/09/2018 | 0.1 | Adição das especificações | Vinícius Cantuária
 27/09/2018 | 0.2 | Correção das especificações | Vinícius Cantuária
+27/09/2018 | 0.3 | Correção do fluxo principal | Vinícius Cantuária
 
 ### 1 Descrição
   - O sistema deverá receber informações da placa raspberry.
@@ -18,7 +19,7 @@ Data | Versão | Descrição | Responsáveis
   - O caso de uso começa quando o usuário retirar algum medicamento.
 
   1. Sistema confirma sincronização com a placa raspberry.
-  2. Sistema envia as atualizações dos medicamentos.
+  2. Sistema recebe as atualizações dos medicamentos.
   3. O caso de uso se encerra.
 
 ### 5 Fluxo Alternativos
