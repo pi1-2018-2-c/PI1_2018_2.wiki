@@ -12,7 +12,7 @@ Data | Versão | Descrição | Responsáveis
   - Placa raspberry deve está sincronizada com o usuário.
 
 ### 4 Fluxo Principal
-  4.1 FP12 - Enviar Informações a Placa Raspberry
+  4.1 FP13 - Enviar Informações a Placa Raspberry
 
   - O caso de uso começa quando o usuário fizer alguma modificação nas informações do medicamento.
 
