@@ -297,7 +297,7 @@ Issue | Descrição | Status | Pontuação
 -- | -- | -- | -- 
 [12](https://github.com/zero101010/PI1_2018_2/issues/) | Refatoração Backlog do Produto. | DIVIDA |
 [13](https://github.com/zero101010/PI1_2018_2/issues/) | Documento EAP. | NOVO | 
-[14](https://github.com/zero101010/PI1_2018_2/issues/) | Cronograma. | DIVIDA | 
+[14](https://github.com/zero101010/PI1_2018_2/issues/14) | Cronograma. | DIVIDA | 
 [15](https://github.com/zero101010/PI1_2018_2/issues/) | Integração continua. | NOVO |
 
 ## Focos de melhoria
