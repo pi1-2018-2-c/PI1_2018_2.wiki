@@ -20,7 +20,7 @@ Este documento está estruturado da seguinte forma:
 * Visão de implementação - Essa seção descreve a estrutura geral do modelo de implementação apoiada pelo diagrama de classes que provê uma perspectiva visual de como as classes devem ser estruturadas.
 
 # Representação da Arquitetura
-![Arquitetura](https://imgur.com/a/HT7J9Eq)
+![Arquitetura](https://imgur.com/iQ1aH75)
 
 # Metas e Restrições de Arquitetura
 
