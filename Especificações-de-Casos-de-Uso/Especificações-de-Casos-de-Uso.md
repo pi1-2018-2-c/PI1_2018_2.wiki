@@ -5,6 +5,7 @@ Data | Versão | Descrição | Responsáveis
 26/09/2018 | 0.3 | Adição de sobre o documento | Vinícius Cantuária
 27/09/2018 | 0.4 | Remoção do caso de uso de contar horário | Vinícius Cantuária
 03/11/2018 | 0.5 | Atualiza casos de uso | Vinícius Cantuária
+20/11/2018 | 0.6 | Adição dos casos de uso de gerenciarmento de módulos | Vinícius Cantuária
 
 # Sobre
 Especificações de Casos de Uso é um documento em que é feito o detalhamento dos casos de uso do sistema, de modo a esclarecer os seus funcionamentos com os seus atores, suas pré condições e seus fluxos principais, alternativos e de excessões.
